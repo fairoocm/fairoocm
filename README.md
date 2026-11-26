@@ -45,7 +45,7 @@ A structured assessment-reporting project focused on scope, methodology, verifie
 
 ## 🤝 Connect
 - GitHub: https://github.com/fairoocm
-- LinkedIn: Add your LinkedIn profile URL here.
+- LinkedIn: https://www.linkedin.com/in/bilal-fairoos-cm-2b5892436/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B8QKGnXKiRcq6XR%2Flx4ai1A%3D%3D
 
 *Learning cybersecurity through practice, careful validation, and responsible testing.*
 
