@@ -1,66 +1,76 @@
-# Hi, I'm Bilal Fairoos 👋
+# Hi, I'm Bilal Fairoos&#x20;
 
-### Cybersecurity Student | Web Security | VAPT
+### Cybersecurity | SOC Operations | Web Security
 
-I'm a BCA student developing practical skills in cybersecurity, web application security, reconnaissance, and vulnerability assessment.
+I'm a final-year BCA student working on cybersecurity labs and projects in SOC operations, network security, web application security, and vulnerability assessment.
 
-My goal is to build strong technical foundations through authorized lab practice, evidence-based testing, and professional security documentation.
+I document my practical work, lab investigations, and security projects on GitHub.
 
 ## 🔐 Areas of Interest
+
+- Security Operations Center (SOC)
+- Blue Team Operations
+- Network Traffic Analysis
 - Web Application Security
 - Vulnerability Assessment and Penetration Testing (VAPT)
-- Network Reconnaissance
-- Linux and Networking
-- Security Reporting and Remediation
+- Threat Detection and Incident Investigation
 
-## 🛠️ Tools I'm Learning
+## &#x20;Tools & Technologies
+
+- Wireshark
 - Kali Linux
 - Nmap
 - Burp Suite
+- FortiGate
+- Python
+- Linux
 - WHOIS, dig, and curl
-- WhatWeb
 
-## 📂 Projects
+## 📂 Projects & Hands-on Labs
 
-### 1. Passive Reconnaissance — OWASP
-Documented publicly observable DNS information, web technology indicators, HTTP security headers, and reconnaissance methodology in a structured report.
+### SOC Analyst Portfolio
 
-**Status:** Report prepared; reviewing evidence and publication suitability.
+My collection of cybersecurity labs, investigation documentation, and practical exercises.
 
-### 2. Web Application VAPT — Training Lab
-A planned hands-on project covering authorized web application testing, evidence collection, risk assessment, and remediation.
+[View SOC Analyst Portfolio](https://github.com/fairoocm/SOC-Analyst-Portfolio)
 
-**Status:** In progress — awaiting access to a working training lab.
+### Endpoint Malware Detection Lab
 
-### 3. Security Assessment and Remediation
-A structured assessment-reporting project focused on scope, methodology, verified findings, risk ratings, and remediation recommendations.
+A hands-on endpoint security lab with malware detection exercises and investigation documentation.
 
-**Status:** Planned.
+[View Project](https://github.com/fairoocm/endpoint-malware-detection-lab)
 
-## 🎯 Current Learning Goals
-- Strengthen networking and Linux fundamentals.
-- Improve practical web security testing skills.
-- Build clear, reproducible security reports.
-- Follow responsible disclosure and authorized testing practices.
+### VulnCloud
+
+A Python and Flask-based web security assessment project.
+
+[View Project](https://github.com/fairoocm/VulnCloud)
+
+### KRAFTON BGMI Security Research
+
+A security research case study documenting a reported issue and its investigation.
+
+[View Project](https://github.com/fairoocm/krafton-bgmi-security-research)
+
+## 📚 Practical Training
+
+- CyberDefenders – HawkEye (Network Forensics)
+- TryHackMe – SOC Fundamentals
+- TryHackMe – SOC Role in Blue Team
+- TryHackMe – Junior Security Analyst Intro
+- TryHackMe – c4ptur3-th3-fl4g
+- Fortinet Training
+
+## &#x20; Current Focus
+
+- Building practical SOC investigation skills.
+- Improving network traffic analysis.
+- Learning firewall configuration and network security.
+- Developing web security testing skills.
+- Documenting hands-on projects and lab findings.
 
 ## 🤝 Connect
-- GitHub: https://github.com/fairoocm
-- LinkedIn: https://www.linkedin.com/in/bilal-fairoos-cm-2b5892436/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B8QKGnXKiRcq6XR%2Flx4ai1A%3D%3D
 
-*Learning cybersecurity through practice, careful validation, and responsible testing.*
-
-
-<!--
-**fairoocm/fairoocm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **GitHub:** [https://github.com/fairoocm](https://github.com/fairoocm)
+- **LinkedIn:** [https://www.linkedin.com/in/bilal-fairoos-cm-2b5892436/](https://www.linkedin.com/in/bilal-fairoos-cm-2b5892436/)
+- **Email:** [bilalcmpanayi@gmail.com](mailto\:bilalcmpanayi@gmail.com)
